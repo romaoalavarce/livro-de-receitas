@@ -1,7 +1,12 @@
 # Livro de Receitas
 
-> **Etapa 4 (E27):** troque este parágrafo por duas ou três frases suas: o que o app mostra,
-> o que a pessoa consegue fazer nele e de onde vêm as receitas.
+## Sobre o projeto
+
+O Livro de Receitas é uma aplicação web desenvolvida com React que permite visualizar e pesquisar receitas culinárias. Cada receita é apresentada em um cartão com informações como nome, imagem, tipo de cozinha, tempo de preparo, dificuldade, quantidade de porções e avaliação.
+
+O usuário pode pesquisar receitas pelo nome e marcar suas favoritas, acompanhando a quantidade de receitas favoritas no cabeçalho da aplicação.
+
+As receitas são carregadas dinamicamente através da API [DummyJSON](https://dummyjson.com/recipes). Durante o carregamento, a aplicação exibe uma mensagem de espera e, caso ocorra algum erro na comunicação com a API, apresenta um aviso ao usuário.
 
 ## Como rodar
 
@@ -13,13 +18,11 @@ Para desligar o servidor, aperte `Ctrl + C` no terminal.
 
 ## Tela
 
-> **Etapa 4 (E27):** tire um print do app funcionando, salve como `docs/tela.png`
-> e troque este parágrafo por esta linha:
-> `![Tela do Livro de Receitas](docs/tela.png)`
+![Tela do Livro de Receitas](docs/tela.png)
 
 ## Feito por
 
-> **Etapa 4 (E27):** o seu nome e o link do seu GitHub.
+Matheus Romão: https://github.com/romaoalavarce
 
 ---
 
